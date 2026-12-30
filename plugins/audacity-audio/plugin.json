@@ -1,0 +1,11 @@
+{
+  "name": "audacity-audio",
+  "displayName": "Audacity Audio Studio (Audacity + VST3 FX)",
+  "version": "1.0.0",
+  "description": "Global audio editing plugin routing all audio DSP, voiceover cleanup, mixing, SFX shaping, and loudness mastering through Audacity (Audacity 3.7.9 mod-script-pipe + Audacity 4.0.2 GUI) and installed VST3 FX plugins (FabFilter, iZotope Neutron 5, iZotope Ozone 12, Slate Digital Fresh Air).",
+  "suggestedPrompts": [
+    "Check Audacity 4, Audacity 3.7 mod-script-pipe, and VST3 plugin status",
+    "Master this voiceover WAV with FabFilter Pro-Q 3, Pro-C 2, Pro-DS, and Pro-L 2",
+    "Run Audacity Loudness Normalization and Noise Gate on this audio file and open it in Audacity 4"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "parallel": 4,
+  "jobs": [
+    {
+      "out": "out/still_01.png",
+      "prompt_file": "example/prompt.txt",
+      "images": [],
+      "aspect": "9:16",
+      "resolution": "1K",
+      "model": "Nano Banana 3"
+    }
+  ]
+}

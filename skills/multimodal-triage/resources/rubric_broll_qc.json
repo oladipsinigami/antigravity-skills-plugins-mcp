@@ -1,0 +1,30 @@
+{
+  "name": "documentary_broll_and_frame_qc",
+  "description": "Screen archival B-roll/image candidates or rendered Blender/HyperFrames snapshot frames for documentary quality, clarity, and rights readiness.",
+  "criteria": [
+    {
+      "id": "visual_clarity",
+      "question": "Is the image or frame sharp, properly exposed, and free of obvious render artifacts, extreme blur, or heavy watermarks?",
+      "type": "score",
+      "weight": 0.30
+    },
+    {
+      "id": "editorial_relevance",
+      "question": "Does the visual clearly depict a documentary-usable subject with strong focal composition and clear narrative context?",
+      "type": "score",
+      "weight": 0.30
+    },
+    {
+      "id": "framing_and_text_safety",
+      "question": "Are captions, titles, logos, and subjects cleanly inside the frame without awkward cropping or unreadable low-contrast text?",
+      "type": "bool",
+      "weight": 0.20
+    },
+    {
+      "id": "rights_clear",
+      "question": "Based on the provided metadata or visible content (no stock watermarks, no ambiguous commercial restrictions), does this appear free of obvious rights blockers? If no metadata is supplied, answer true only when no watermark or broadcast logo is visible.",
+      "type": "bool",
+      "weight": 0.20
+    }
+  ]
+}

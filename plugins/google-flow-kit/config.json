@@ -1,0 +1,52 @@
+{
+  "defaults": {
+    "image_res": "1k"
+  },
+  "flow": {
+    "browser": "background",
+    "mac_headless": true,
+    "win_headless": true,
+    "chrome_path": "",
+    "close_when_idle_s": 240,
+    "close_unused_min": 20,
+    "parallel_images": 4,
+    "parallel_video": 1,
+    "omni_models": ["Omni 1.2 Flash", "Omni 1.1 Flash"],
+    "omni_scan_every_min": 525600,
+    "credit_usd": 0.01,
+    "credits": {
+      "nano_banana_3": 0,
+      "nano_banana_2_1": 0,
+      "nano_banana_2_lite": 0,
+      "omni_flash_720p": { "4": 7, "6": 10, "8": 12, "10": 15 },
+      "omni_1_2_720p": { "3": 9, "4": 12, "5": 15, "6": 18, "7": 21, "8": 24, "9": 27, "10": 30 }
+    },
+    "human": {
+      "enabled": true,
+      "mouse_steps": [12, 24],
+      "move_delay_s": [0.006, 0.016],
+      "hover_s": [0.12, 0.30],
+      "click_hold_s": [0.045, 0.11],
+      "post_click_s": [0.08, 0.22],
+      "key_hold_s": [0.03, 0.08],
+      "type_chunk_s": [0.045, 0.14],
+      "type_punct_s": [0.12, 0.30],
+      "page_settle_s": [0.7, 1.8],
+      "prompt_focus_s": [0.15, 0.45],
+      "start_xy": [640, 420]
+    },
+    "guard": {
+      "enabled": true,
+      "per_hour": 30,
+      "per_day": 100,
+      "min_gap_s": 8,
+      "gap_jitter_s": 6,
+      "break_every": 12,
+      "break_s": [18, 45],
+      "first_pause_min": 30,
+      "second_pause_h": 12,
+      "limit_pause_h": 2,
+      "consent_hold_h": 6
+    }
+  }
+}

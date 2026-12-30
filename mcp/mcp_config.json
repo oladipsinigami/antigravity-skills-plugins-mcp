@@ -1,0 +1,33 @@
+{
+  "mcpServers": {
+    "youtube": {
+      "command": "node",
+      "args": [
+        "C:\\Users\\USER\\AppData\\Local\\Programs\\youtube-mcp\\dist\\server\\index.mjs"
+      ]
+    },
+    "broll": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/edigeh/broll-mcp",
+        "broll-mcp"
+      ],
+      "env": {
+        "BROLL_AGENT_MODEL": "gemini"
+      }
+    },
+    "blender": {
+      "command": "uvx",
+      "args": [
+        "mcp-for-blender"
+      ]
+    },
+    "wikimedia": {
+      "command": "C:\\Users\\USER\\AppData\\Local\\Programs\\wikimedia-mcp\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\Users\\USER\\AppData\\Local\\Programs\\wikimedia-mcp\\server.py"
+      ]
+    }
+  }
+}

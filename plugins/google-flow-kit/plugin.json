@@ -1,0 +1,6 @@
+{
+  "name": "google-flow-kit",
+  "displayName": "Google Flow Kit (Windows)",
+  "version": "1.0.0",
+  "description": "Headless local CLI and MCP connector for Google Flow on Windows — generate $0 Nano Banana 3 stills (1x or 4x parallel) and 1080p Omni Flash video clips using your own signed-in Google AI Pro/Ultra account."
+}

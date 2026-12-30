@@ -1,0 +1,11 @@
+{
+  "name": "video-tools",
+  "displayName": "Video Tools (Overlays & SFX)",
+  "version": "1.0.0",
+  "description": "Global library and stdio MCP server for local video overlays (film grain, fog loops, light leaks, scratched film, lens flares, HUD targets, glitches, grunge type) and 2,100+ studio WAV sound effects.",
+  "suggestedPrompts": [
+    "List all available overlay packs and SFX categories from Video Tools",
+    "Search Video Tools for fog, film grain, or light leak overlays for my video",
+    "Find radio static, radar sweep, or impact SFX and stage them into my project"
+  ]
+}

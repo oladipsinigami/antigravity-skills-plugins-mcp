@@ -1,0 +1,16 @@
+{
+  "name": "craft-flow",
+  "displayName": "Craft Flow (Windows Preview)",
+  "version": "0.4.7",
+  "description": "Windows x64 preview for Antigravity. Use Google Flow credits in regular Chrome with Windows UI Automation. No extra extension or API key for this workflow. Native helpers are unsigned. First sign-in, spending and automatic imports still need testing. Independent plugin.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Fini Yang",
+    "url": "https://finiyang.com"
+  },
+  "suggestedPrompts": [
+    "Open Craft Flow so I can use my Google Flow credits. Let me sign in and confirm the cost in the panel.",
+    "Open this image in Craft Flow to work with layers and animation",
+    "Open the Craft Flow timeline to edit my video clips"
+  ]
+}

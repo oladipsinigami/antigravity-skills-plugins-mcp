@@ -1,0 +1,13 @@
+{
+  "name": "agent-skills",
+  "displayName": "Agent Skills",
+  "description": "Personal library of agent skills from oladipsinigami/agent-skills covering engineering, frontend design, documents, video/HyperFrames, crypto/payments, and planning.",
+  "version": "1.0.0",
+  "author": "oladipsinigami",
+  "repository": "https://github.com/oladipsinigami/agent-skills",
+  "suggestedPrompts": [
+    "Design a polished frontend interface using my frontend-design skill",
+    "Create a HyperFrames video composition with synced audio and animations",
+    "Plan and review an engineering implementation using my planning skills"
+  ]
+}

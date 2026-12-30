@@ -1,0 +1,30 @@
+{
+  "binaries": {
+    "gcalendar": {
+      "darwin_arm64": {
+        "url": "https://storage.googleapis.com/antigravity-public/plugin/cli/1017793813/darwin_arm64/gcalendar",
+        "sha256": "5af2482c34ed3edbb5b6458aa000f15ec871f19316d8d5e24502819627083b81"
+      },
+      "darwin_amd64": {
+        "url": "https://storage.googleapis.com/antigravity-public/plugin/cli/1017793813/darwin_x86_64/gcalendar",
+        "sha256": "98ed462f205a62848c0f22b846dd513d29cdc9c2d7e589bd5357d313f34826e6"
+      },
+      "linux_amd64": {
+        "url": "https://storage.googleapis.com/antigravity-public/plugin/cli/1017793813/linux_x86_64/gcalendar",
+        "sha256": "80b5374bdb0e300cb97da043bcd5f84b4c0cbe289f4c02fa0a4d998cf7d41934"
+      },
+      "linux_arm64": {
+        "url": "https://storage.googleapis.com/antigravity-public/plugin/cli/1017793813/linux_arm64/gcalendar",
+        "sha256": "45cc6194ee15b211a5eb381fd9ce95a9a9f59a42a8db196b892f971aace7f9a7"
+      },
+      "windows_amd64": {
+        "url": "https://storage.googleapis.com/antigravity-public/plugin/cli/1017793813/windows_x86_64/gcalendar",
+        "sha256": "4eea497957f4fc6a1a80ef4a5ca73f1c6779d518251a19fbb9d150046667ec25"
+      },
+      "windows_arm64": {
+        "url": "https://storage.googleapis.com/antigravity-public/plugin/cli/1017793813/windows_arm64/gcalendar",
+        "sha256": "a1736aef7a19ae25354706b3932e1b29b2225915891ea01e6d7032d3275320ad"
+      }
+    }
+  }
+}

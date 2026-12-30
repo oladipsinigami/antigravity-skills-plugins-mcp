@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "google-flow": {
+      "command": "C:/Users/USER/AppData/Local/Programs/Python/Python312/python.exe",
+      "args": [
+        "C:/Users/USER/.gemini/config/plugins/google-flow-kit/tools/mcp_server.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}

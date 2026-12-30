@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "video-tools": {
+      "command": "C:/Users/USER/AppData/Local/Programs/Python/Python312/python.exe",
+      "args": [
+        "C:/Users/USER/.gemini/config/plugins/video-tools/server/mcp_server.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "VIDEO_TOOLS_ROOT": "C:/Users/USER/Downloads/Gemini_Documentary_Production_Studio_Handoff/Video tools"
+      }
+    }
+  }
+}

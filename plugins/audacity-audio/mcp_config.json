@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "audacity-audio": {
+      "command": "C:/Users/USER/.gemini/config/plugins/audacity-audio/.venv/Scripts/python.exe",
+      "args": [
+        "C:/Users/USER/.gemini/config/plugins/audacity-audio/server/mcp_server.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "AUDACITY4_EXE": "C:/Program Files/Audacity 4/bin/Audacity4.exe",
+        "AUDACITY3_EXE": "C:/Users/USER/AppData/Local/Programs/Audacity3/Audacity.exe",
+        "VST3_DIR": "C:/Program Files/Common Files/VST3",
+        "AUDACITY4_KNOWN_PLUGINS": "C:/Users/USER/AppData/Local/audacity/Audacity4/known_audio_plugins.json"
+      }
+    }
+  }
+}

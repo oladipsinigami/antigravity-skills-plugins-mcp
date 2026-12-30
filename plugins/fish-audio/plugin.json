@@ -1,0 +1,11 @@
+{
+  "name": "fish-audio",
+  "displayName": "Fish Audio (Voice Generation & Cloning)",
+  "version": "1.0.0",
+  "description": "Fish Audio MCP plugin bundling both the official OAuth cloud MCP (https://api.fish.audio/mcp for s3-pro using web/plan credits) and a local API-key stdio MCP (s2.1-pro-free default, plus paid API models s3-pro, drama-3, s2.1-pro, s2-pro, s1).",
+  "suggestedPrompts": [
+    "List my Fish Audio voices and check API connection status",
+    "Generate a WAV voiceover using my singami voice on Fish Audio",
+    "Search the Fish Audio voice library for a cinematic documentary narrator"
+  ]
+}

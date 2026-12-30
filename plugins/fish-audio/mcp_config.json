@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "fish-audio": {
+      "command": "C:/Users/USER/AppData/Local/Programs/Python/Python312/python.exe",
+      "args": [
+        "C:/Users/USER/.gemini/config/plugins/fish-audio/server/mcp_server.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "FISH_API_KEY": "<YOUR_FISH_API_KEY>",
+        "FISH_API_BASE": "https://api.fish.audio",
+        "FISH_DEFAULT_MODEL": "s2.1-pro-free",
+        "FISH_DEFAULT_VOICE_ID": "bb2e5483692e4c3ab49548882dbc7592",
+        "FISH_OUTPUT_DIR": "C:/Users/USER/.gemini/antigravity/scratch/fish-audio-outputs"
+      }
+    },
+    "fish-audio-cloud": {
+      "url": "https://api.fish.audio/mcp"
+    }
+  }
+}
